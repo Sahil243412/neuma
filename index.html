@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Niuma Belleza — Tu salón de belleza en Madrid. Expertos en peluquería, extensiones, pelucas y tratamientos capilares.">
+    <title>Niuma Belleza — Salón de Belleza en Madrid</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-wrap">
+            <a href="#home" class="nav-logo">
+                <span class="logo-n">N</span>
+                <span class="logo-txt">Niuma<span class="logo-thin">Belleza</span></span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Inicio</a></li>
+                <li><a href="#about" class="nav-link">Nosotros</a></li>
+                <li><a href="#gallery" class="nav-link">Galería</a></li>
+                <li><a href="#services" class="nav-link">Servicios</a></li>
+                <li><a href="#contact" class="nav-link">Contacto</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Reserva tu Cita</a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menú"><span class="hamburger"></span></button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-dim"></div>
+        <div class="hero-sparkles" id="sparkles"></div>
+        <div class="hero-body">
+            <span class="hero-tag anim"><i class="fas fa-star"></i> Madrid · Salón Profesional <i
+                    class="fas fa-star"></i></span>
+            <h1 class="hero-title anim">Niuma<br><span class="hero-hl">Belleza</span></h1>
+            <p class="hero-lead anim">Tu Salón de Belleza en Madrid</p>
+            <p class="hero-sub anim">Expertos en peluquería, extensiones y tratamientos capilares. Descubre un espacio
+                donde tu estilo cobra vida.</p>
+            <div class="hero-actions anim">
+                <a href="#contact" class="btn btn-rose"><span>Reserva tu Cita</span><i
+                        class="fas fa-arrow-right"></i></a>
+                <a href="#services" class="btn btn-outline">Nuestros Servicios</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-pill">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-row">
+                <div class="about-visual anim">
+                    <div class="av-main"><img
+                            src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&h=750&fit=crop&q=80"
+                            alt="Niuma Belleza Interior" loading="lazy"></div>
+                    <div class="av-accent"><img
+                            src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=400&h=500&fit=crop&q=80"
+                            alt="Estilista" loading="lazy"></div>
+                    <div class="av-badge"><i class="fas fa-heart"></i><span>Pasión por<br>la Belleza</span></div>
+                </div>
+                <div class="about-text anim">
+                    <span class="label">Sobre Nosotros</span>
+                    <h2 class="title">Tu Espacio de <span class="hl">Belleza y Estilo</span></h2>
+                    <div class="rule"></div>
+                    <p class="lead-p">En <strong>Niuma Belleza</strong>, creemos que cada persona merece sentirse
+                        especial. Nuestro salón en el corazón de Madrid es un refugio de estilo, cuidado y creatividad.
+                    </p>
+                    <p>Con años de experiencia en el mundo de la peluquería y la estética, nuestro equipo de
+                        profesionales te ofrece servicios de la más alta calidad: desde cortes y peinados personalizados
+                        hasta extensiones de cabello natural, pelucas y tratamientos capilares avanzados.</p>
+                    <p>Nos apasiona transformar tu imagen y ayudarte a descubrir tu mejor versión. Cada visita es una
+                        experiencia única, con atención personalizada y productos premium.</p>
+                    <div class="about-pills">
+                        <span class="pill"><i class="fas fa-check"></i> Extensiones Naturales</span>
+                        <span class="pill"><i class="fas fa-check"></i> Pelucas Premium</span>
+                        <span class="pill"><i class="fas fa-check"></i> Tratamientos Capilares</span>
+                        <span class="pill"><i class="fas fa-check"></i> Atención Personalizada</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="sec-head anim">
+                <span class="label">Portafolio</span>
+                <h2 class="title">Nuestra <span class="hl">Galería</span></h2>
+                <p class="sec-sub">Inspírate con nuestros trabajos: cortes, extensiones, transformaciones y más.</p>
+            </div>
+            <div class="gal-grid">
+                <div class="gal gi-tall anim" data-i="0"><img
+                        src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&h=900&fit=crop&q=80"
+                        alt="Peinado elegante" loading="lazy">
+                    <div class="gal-ov"><span>Extensiones</span><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gal anim" data-i="1"><img
+                        src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&h=400&fit=crop&q=80"
+                        alt="Corte moderno" loading="lazy">
+                    <div class="gal-ov"><span>Corte & Estilo</span><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gal anim" data-i="2"><img
+                        src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&h=400&fit=crop&q=80"
+                        alt="Coloración" loading="lazy">
+                    <div class="gal-ov"><span>Coloración</span><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gal anim" data-i="3"><img
+                        src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=600&h=400&fit=crop&q=80"
+                        alt="Salón" loading="lazy">
+                    <div class="gal-ov"><span>Nuestro Espacio</span><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gal gi-tall anim" data-i="4"><img
+                        src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?w=600&h=900&fit=crop&q=80"
+                        alt="Tratamiento" loading="lazy">
+                    <div class="gal-ov"><span>Tratamiento</span><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gal anim" data-i="5"><img
+                        src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=600&h=400&fit=crop&q=80"
+                        alt="Transformación" loading="lazy">
+                    <div class="gal-ov"><span>Transformación</span><i class="fas fa-expand"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <button class="lb-x" id="lb-x">&times;</button>
+        <button class="lb-arr lb-p" id="lb-p"><i class="fas fa-chevron-left"></i></button>
+        <button class="lb-arr lb-n" id="lb-n"><i class="fas fa-chevron-right"></i></button>
+        <div class="lb-inner"><img src="" alt="" id="lb-img">
+            <p class="lb-cap" id="lb-cap"></p>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="sec-head anim">
+                <span class="label">Servicios</span>
+                <h2 class="title">Lo Que <span class="hl">Ofrecemos</span></h2>
+                <p class="sec-sub">Servicios profesionales de peluquería y belleza para resaltar tu estilo único.</p>
+            </div>
+            <div class="srv-grid">
+                <div class="srv anim">
+                    <div class="srv-ico"><i class="fas fa-cut"></i></div>
+                    <div class="srv-body">
+                        <h3>Cortes &amp; Peinados</h3>
+                        <p>Estilismo moderno y personalizado para todo tipo de cabello. Cortes que definen tu identidad
+                            con precisión y creatividad.</p>
+                    </div>
+                    <span class="srv-no">01</span>
+                </div>
+                <div class="srv anim">
+                    <div class="srv-ico"><i class="fas fa-magic"></i></div>
+                    <div class="srv-body">
+                        <h3>Extensiones &amp; Pelucas</h3>
+                        <p>Extensiones de cabello natural y pelucas premium de la más alta calidad. Transformaciones
+                            naturales y duraderas.</p>
+                    </div>
+                    <span class="srv-no">02</span>
+                </div>
+                <div class="srv anim">
+                    <div class="srv-ico"><i class="fas fa-spa"></i></div>
+                    <div class="srv-body">
+                        <h3>Tratamientos Capilares</h3>
+                        <p>Nutrición, reparación e hidratación profunda. Keratina, botox capilar y tratamientos
+                            restauradores para un cabello sano y brillante.</p>
+                    </div>
+                    <span class="srv-no">03</span>
+                </div>
+                <div class="srv anim">
+                    <div class="srv-ico"><i class="fas fa-palette"></i></div>
+                    <div class="srv-body">
+                        <h3>Color &amp; Mechas</h3>
+                        <p>Coloración profesional, mechas, balayage y técnicas de última tendencia con productos de
+                            primera calidad para resultados vibrantes.</p>
+                    </div>
+                    <span class="srv-no">04</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-row">
+                <div class="contact-info anim">
+                    <span class="label">Contacto</span>
+                    <h2 class="title">Visítanos en <span class="hl">Madrid</span></h2>
+                    <p class="ci-intro">Reserva tu cita o ven a conocernos. Estamos en pleno centro de Madrid, listos
+                        para transformar tu estilo.</p>
+                    <div class="ci-cards">
+                        <div class="ci">
+                            <div class="ci-ic"><i class="fas fa-map-marker-alt"></i></div>
+                            <div><strong>Dirección</strong><span>Calle de las Tres Cruces, 4<br>28013 Madrid,
+                                    Spain</span></div>
+                        </div>
+                        <div class="ci">
+                            <div class="ci-ic"><i class="fas fa-phone-alt"></i></div>
+                            <div><strong>Teléfono</strong><a href="tel:+34915329197">+34 915 32 91 97</a></div>
+                        </div>
+                        <div class="ci">
+                            <div class="ci-ic"><i class="fas fa-envelope"></i></div>
+                            <div><strong>Email</strong><a href="mailto:info@niumabelleza.es">info@niumabelleza.es</a>
+                            </div>
+                        </div>
+                        <div class="ci">
+                            <div class="ci-ic"><i class="fas fa-clock"></i></div>
+                            <div><strong>Horario</strong><span>Lun – Sáb: 10:00 – 20:00<br>Domingo: Cerrado</span></div>
+                        </div>
+                    </div>
+                    <div class="ci-soc">
+                        <a href="#" class="soc"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="soc"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="soc"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="soc"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                    <div class="map-ph">
+                        <div class="map-in"><i class="fas fa-map-marker-alt map-pin"></i><span>Niuma
+                                Belleza</span><small>C/ Tres Cruces, 4 · Madrid</small></div>
+                    </div>
+                </div>
+                <div class="contact-form-wrap anim">
+                    <form class="cform" id="cform">
+                        <h3>Envíanos un Mensaje</h3>
+                        <p class="cf-sub">Te responderemos lo antes posible.</p>
+                        <div class="fg"><label for="name">Nombre</label><input type="text" id="name" name="name"
+                                placeholder="Tu nombre" required></div>
+                        <div class="fg"><label for="email">Email</label><input type="email" id="email" name="email"
+                                placeholder="tu@email.com" required></div>
+                        <div class="fg"><label for="phone">Teléfono</label><input type="tel" id="phone" name="phone"
+                                placeholder="+34 600 000 000"></div>
+                        <div class="fg"><label for="message">Mensaje</label><textarea id="message" name="message"
+                                rows="4" placeholder="¿En qué podemos ayudarte?" required></textarea></div>
+                        <button type="submit" class="btn btn-rose btn-full" id="sbtn"><span>Enviar Mensaje</span><i
+                                class="fas fa-paper-plane"></i></button>
+                        <div class="cf-ok" id="cf-ok"><i class="fas fa-check-circle"></i><span>¡Enviado! Te
+                                contactaremos pronto.</span></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="ft-grid">
+                <div class="ft-brand">
+                    <a href="#home" class="ft-logo"><span class="logo-n">N</span><span class="logo-txt">Niuma<span
+                                class="logo-thin">Belleza</span></span></a>
+                    <p>Tu salón de belleza de confianza en el centro de Madrid.</p>
+                </div>
+                <div class="ft-col">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#about">Nosotros</a></li>
+                        <li><a href="#gallery">Galería</a></li>
+                        <li><a href="#services">Servicios</a></li>
+                        <li><a href="#contact">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="ft-col">
+                    <h4>Horario</h4>
+                    <ul class="hrs">
+                        <li><span>Lun – Sáb</span><span>10:00 – 20:00</span></li>
+                        <li><span>Domingo</span><span>Cerrado</span></li>
+                    </ul>
+                </div>
+                <div class="ft-col">
+                    <h4>Síguenos</h4>
+                    <div class="ft-soc"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i
+                                class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-tiktok"></i></a></div>
+                </div>
+            </div>
+            <div class="ft-bottom">
+                <p>&copy; 2026 Niuma Belleza. Todos los derechos reservados. · <a href="#">Privacidad</a> · <a
+                        href="#">Términos</a></p><a href="#home" class="btt"><i class="fas fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
